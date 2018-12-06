@@ -10,6 +10,13 @@ Instructions for Scraping are a bit different for each county. The specific comm
 
 [Cuyahoga County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Cuyahoga-County)
 
+# Django Admin
+Django provides a graphical user interface for the data. To explore this user interface, we will need to start the application server included within django. We can do this by, in a terminal window, navigating to the top level of the project (where the `manage.py` file is), and running the following command
+*  `python manage.py runserver`
+*  Then, in any web browser, we can access the interface by going to `localhost:8000/admin`
+*  We'll be required to log in. If you haven't made an admin account yet, you can do so by running the command `python manage.py createsuperuser`
+*  When you're ready to stop the server, press ctrl + c. (It's a good idea to stop the server when you're done using it to free up port 8000!)
+
 # Any additional doubts? 
 With any additional questions, the following documentation links are very helpful. 
 
