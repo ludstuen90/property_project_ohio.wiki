@@ -23,4 +23,4 @@ Once you have all the pre-requisites installed, you're ready to start installing
 * Clone the application from GitHub by running `git clone [address_to_this_project]`
 * Create a virtualenvironment for this project by `cd`ing into the director you cloned, and running `virtualenv env`. (Feel free to replace 'env' with your name of choice for the virtual environment. 
 * Activate the virtualenvironment by, if on a Mac, running `source env/bin/activate`. (Here, 'env' is the name of the folder of your virtual environment; this assumes you used `env` as in the section above. 
-* 
+* Create a `.env` file inside of the `ohio` folder (alongside the `settings.py` file.
