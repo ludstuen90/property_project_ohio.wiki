@@ -8,7 +8,7 @@ Instructions for Scraping are a bit different for each county. The specific comm
 
 [Warren County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Warren-County)
 
-Cuyahoga County
+[Cuyahoga County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Cuyahoga-County)
 
 # Any additional doubts? 
 With any additional questions, the following documentation links are very helpful. 
