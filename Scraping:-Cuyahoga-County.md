@@ -5,3 +5,6 @@ Loading the initial data for Cuyahoga County can happen by simply running a comm
 # Scraping Data
 Once all of the initial data has been ran, we can run the command to scrape the data. As above, make sure you've changed into the `property_project_ohio/scrapyohio` folder. Then, run the following command: 
   * `scrapy crawl cuyahoga`
+
+**Only after** the command above has ran, we're ready to scrape mortgage data. We need to wait until all properties from the command above have been scraped, otherwise we'll be wasting our time. From the same folder as above (`property_project_ohio/scrapyohio`), run the following command: 
+  * `scrapy crawl cuyahoga-real`
