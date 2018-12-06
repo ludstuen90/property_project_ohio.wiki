@@ -10,6 +10,10 @@ Instructions for Scraping are a bit different for each county. The specific comm
 
 [Cuyahoga County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Cuyahoga-County)
 
+# Querying the Database
+
+There are a variety of ways to query the database. Just to be safe, it's a good idea to access the database using an account that has only read-only permissions: 
+
 # Django Admin
 Django provides a graphical user interface for the data. To explore this user interface, we will need to start the application server included within django. We can do this by, in a terminal window, navigating to the top level of the project (where the `manage.py` file is), and running the following command
 *  `python manage.py runserver`
