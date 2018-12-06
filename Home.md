@@ -6,7 +6,7 @@ Welcome to the Ohio wiki! This page documents good-to-know knowledge for how to 
 # Scraping Instructions
 Instructions for Scraping are a bit different for each county. The specific commands depend on what technologies are required to achieve the results we want. Consult these pages below for instructions on how to scrape: 
 
-Warren County
+[Warren County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Warren-County)
 
 Cuyahoga County
 
