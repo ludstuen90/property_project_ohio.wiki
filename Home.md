@@ -6,6 +6,8 @@ Welcome to the Ohio wiki! This page documents good-to-know knowledge for how to 
 # Scraping Instructions
 Instructions for Scraping are a bit different for each county. The specific commands depend on what technologies are required to achieve the results we want. Consult these pages below for instructions on how to scrape: 
 
+Warren County
+Cuyahoga County
 
 # Any additional doubts? 
 With any additional questions, the following documentation links are very helpful. 
