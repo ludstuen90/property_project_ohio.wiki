@@ -18,3 +18,9 @@ Once the initial data is loaded, we're ready to scrape.
 2. **ONLY AFTER** the first command has finished, we can run this second command to scrape mortgage information. it depends on information downloaded in the first command, so otherwise we'd be wasting time.
   * `cd` up to the initial folder of the project (`property_projects_ohio`, where `manage.py` is) and run the command `python manage.py warren-mort`
   * This command will also likely take a while to run!
+
+
+# Filtering Data Queried 
+`warren-mort`: We can change which records are queried by altering the variable `warren_county_items` in the `__init__` function 
+
+`warren`: We can change which records are queried by altering the `please_parse_these_items` variable in `retrieve_all_warren_county_urls()`
