@@ -42,6 +42,6 @@ Cuyahoga County: <br>
 ❌ Mortgage amount (only appears to be stored in PDFs, which aren't easily scraped)<br>
 ❌ CAUV property<br>
 ❌ Next year's taxes (2018, as of December, 2018)<br>
-⌛️ Tax Lien<br>
+⌛️ Delinquent Tax Amount<br>
 ⌛️ LLC name change<br>
 ⌛️ School District<br>
