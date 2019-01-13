@@ -31,14 +31,14 @@ PropertyTransfer
 
 Key: <br>
 ❌ Information not available <br>
-⌛️ Information available, scraping process being created
+⌛️ Information available, scraping process being created 
 
 Warren County: <br>
 ❌ Date of LLC name change <br>
 ❌ Tax Lien <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
-⌛️ Property Transfers<br>
+⌛️ Property Transfers (*Enhancement, not MVP*) <br>
 
 Cuyahoga County: <br>
 ❌ Account Number: This field is used only to pull in Warren County information; <br>
