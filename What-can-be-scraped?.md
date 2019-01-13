@@ -1,6 +1,7 @@
 # What is scraped? 
 
 In general, we can assume the following information is stored for each county: 
+```
 parcel_number
 account_number
 legal_acres
@@ -23,6 +24,7 @@ owner_occupancy_indicated
 county
 tax_address
 TaxData
+```
 
 Key: 
 ❌ Information not available
