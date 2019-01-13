@@ -44,7 +44,7 @@ Cuyahoga County: <br>
 ❌ Account Number: This field is used only to pull in Warren County information; <br>
 ❌ Mortgage amount (only appears to be stored in PDFs, which aren't easily scraped. Instead, we scrape PropertyTransfers)<br>
 ❌ CAUV property<br>
-❌ Next year's taxes (2018, as of December, 2018)<br>
+❌ Next year's taxes (Pay in 2019, as of December, 2018... in 2019, this would be taxes for pay year 2020)<br>
 ⌛️ Delinquent Tax Amount<br>
 ❌ Date of LLC name change <br>
 ⌛️ School District<br>
