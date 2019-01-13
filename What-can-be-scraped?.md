@@ -24,13 +24,17 @@ county
 tax_address
 TaxData
 
+Key: 
+❌ Information not available
+⌛️ Information available, but scraping process doesn't exist yet
+
 Warren County: 
 
 ❌ Date of LLC name change <br>
 ❌ Tax Lien <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
-
+⌛️ Property Transfers
 
 Cuyahoga County: 
 ❌ 
