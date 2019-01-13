@@ -10,6 +10,10 @@ Instructions for Scraping are a bit different for each county. The specific comm
 
 [Cuyahoga County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Cuyahoga-County)
 
+# Scraped Information
+
+What information are we scraping? Click here to see a list of all information that is scraped, and a status update on each county. 
+
 # Querying the Database
 
 There are a variety of ways to query the database. Just to be safe, it's a good idea to access the database using an account that has only read-only permissions: 
