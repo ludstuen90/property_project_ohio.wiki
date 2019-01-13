@@ -1,0 +1,31 @@
+# What is scraped? 
+
+In general, we can assume the following information is stored for each county: 
+parcel_number
+account_number
+legal_acres
+legal_description
+owner
+date_sold
+date_of_LLC_name_change
+date_of_mortgage
+mortgage_amount
+property_class
+property_rating
+land_use
+tax_district
+school_district_name
+school_district
+tax_lien
+tax_lien_information_source
+cauv_property
+owner_occupancy_indicated
+county
+tax_address
+TaxData
+
+Warren County: 
+
+
+Cuyahoga County: 
+❌ 
