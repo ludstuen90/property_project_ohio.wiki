@@ -33,14 +33,14 @@ Key: <br>
 ❌ Information not available <br>
 ⌛️ Information available, scraping process being created 
 
-Warren County: <br>
+## Warren County
 ❌ Date of LLC name change <br>
 ❌ Tax Lien <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
 ⌛️ Property Transfers (*Enhancement, not MVP*) <br>
 
-Cuyahoga County: <br>
+## Cuyahoga County
 ❌ Account Number: This field is used only to pull in Warren County information; <br>
 ❌ Mortgage amount (only appears to be stored in PDFs, which aren't easily scraped. Instead, we scrape PropertyTransfers)<br>
 ❌ CAUV property<br>
