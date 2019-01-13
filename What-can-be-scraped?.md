@@ -41,7 +41,7 @@ Key: <br>
 ⌛️ Delinquent Tax Amount (<a href="https://github.com/ludstuen90/property_project_ohio/issues/53">*Enhancement, not MVP*</a>) <br>
 
 
-## Cuyahoga County
+## <a href="https://github.com/ludstuen90/property_project_ohio/milestone/3">Cuyahoga County</a>
 ❌ Account Number: This field is used only to pull in Warren County information; <br>
 ❌ Mortgage amount (only appears to be stored in PDFs, which aren't easily scraped. Instead, we scrape PropertyTransfers)<br>
 ❌ CAUV property<br>
