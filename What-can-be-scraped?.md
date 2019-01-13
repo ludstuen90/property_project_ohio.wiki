@@ -46,7 +46,7 @@ Key: <br>
 ❌ Mortgage amount (only appears to be stored in PDFs, which aren't easily scraped. Instead, we scrape PropertyTransfers)<br>
 ❌ CAUV property<br>
 ❌ Next year's taxes (Pay in 2019, as of December, 2018... in 2019, this would be taxes for pay year 2020)<br>
-⌛️ Delinquent Tax Amount (Will scrape this instead of ❌ tax lien) <br>
+⌛️ <a href="https://github.com/ludstuen90/property_project_ohio/issues/101">Delinquent Tax Amount (Will scrape this instead of ❌ tax lien) </a><br>
 ❌ Date of LLC name change <br>
 ⌛️ <a href="https://github.com/ludstuen90/property_project_ohio/issues/104">School District</a><br>
 
