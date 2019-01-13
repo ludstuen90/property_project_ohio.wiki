@@ -34,7 +34,7 @@ Key: <br>
 ⌛️ Information available, scraping process being created 
 
 ## Warren County
-⌛️  Date of LLC name change (*Enhancement, not MVP*) <br>
+⌛️  Date of LLC name change (<a href="https://github.com/ludstuen90/property_project_ohio/issues/54">*Enhancement, not MVP*</a>) <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
 ⌛️ Property Transfers (*Enhancement, not MVP*) <br>
