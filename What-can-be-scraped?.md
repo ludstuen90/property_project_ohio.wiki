@@ -28,7 +28,7 @@ TaxData
 
 Key: <br>
 ❌ Information not available <br>
-⌛️ Information available, but scraping process doesn't exist yet
+⌛️ Information available, scraping process being created
 
 Warren County: <br>
 ❌ Date of LLC name change <br>
