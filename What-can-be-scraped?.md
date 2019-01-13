@@ -34,7 +34,7 @@ Key: <br>
 ⌛️ Information available, scraping process being created 
 
 ## Warren County
-❌ Date of LLC name change <br>
+⌛️  Date of LLC name change (*Enhancement, not MVP*) <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
 ⌛️ Property Transfers (*Enhancement, not MVP*) <br>
