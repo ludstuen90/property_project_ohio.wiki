@@ -50,5 +50,5 @@ Key: <br>
 ❌ Date of LLC name change <br>
 ⌛️ <a href="https://github.com/ludstuen90/property_project_ohio/issues/104">School District</a><br>
 
-## Cuyahoga County
+## Franklin County
 *** Coming up next! ***
