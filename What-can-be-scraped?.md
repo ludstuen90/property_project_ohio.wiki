@@ -39,6 +39,7 @@ Warren County:
 ⌛️ Property Transfers<br>
 
 Cuyahoga County: <br>
+❌ Account Number: This field is used only to pull in Warren County information
 ❌ Mortgage amount (only appears to be stored in PDFs, which aren't easily scraped)<br>
 ❌ CAUV property<br>
 ❌ Next year's taxes (2018, as of December, 2018)<br>
