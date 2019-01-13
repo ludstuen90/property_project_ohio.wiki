@@ -25,6 +25,8 @@ tax_address
 TaxData
 
 Warren County: 
+❌ Date of LLC name change
+❌ Tax Lien
 
 
 Cuyahoga County: 
