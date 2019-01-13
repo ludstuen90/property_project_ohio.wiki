@@ -35,10 +35,11 @@ Key: <br>
 
 ## Warren County
 ❌ Date of LLC name change <br>
-❌ Tax Lien <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
 ⌛️ Property Transfers (*Enhancement, not MVP*) <br>
+⌛️ Delinquent Tax Amount (*Enhancement, not MVP*) <br>
+
 
 ## Cuyahoga County
 ❌ Account Number: This field is used only to pull in Warren County information; <br>
