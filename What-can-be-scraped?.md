@@ -43,5 +43,5 @@ Cuyahoga County: <br>
 ❌ CAUV property<br>
 ❌ Next year's taxes (2018, as of December, 2018)<br>
 ⌛️ Delinquent Tax Amount<br>
-⌛️ LLC name change<br>
+❌ Date of LLC name change <br>
 ⌛️ School District<br>
