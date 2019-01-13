@@ -26,8 +26,8 @@ tax_address
 TaxData
 ```
 
-Key: 
-❌ Information not available
+Key: <br>
+❌ Information not available <br>
 ⌛️ Information available, but scraping process doesn't exist yet
 
 Warren County: 
@@ -36,7 +36,7 @@ Warren County:
 ❌ Tax Lien <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
-⌛️ Property Transfers
+⌛️ Property Transfers<br>
 
-Cuyahoga County: 
+Cuyahoga County: <br>
 ❌ 
