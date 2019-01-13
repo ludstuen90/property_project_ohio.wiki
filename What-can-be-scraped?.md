@@ -30,8 +30,7 @@ Key: <br>
 ❌ Information not available <br>
 ⌛️ Information available, but scraping process doesn't exist yet
 
-Warren County: 
-
+Warren County: <br>
 ❌ Date of LLC name change <br>
 ❌ Tax Lien <br>
 ❌ Property Class <br>
