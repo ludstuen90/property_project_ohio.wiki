@@ -38,7 +38,7 @@ Key: <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
 ⌛️ Property Transfers (*Enhancement, not MVP*) <br>
-⌛️ Delinquent Tax Amount (*Enhancement, not MVP*) <br>
+⌛️ Delinquent Tax Amount (<a href="https://github.com/ludstuen90/property_project_ohio/issues/53">*Enhancement, not MVP*</a>) <br>
 
 
 ## Cuyahoga County
