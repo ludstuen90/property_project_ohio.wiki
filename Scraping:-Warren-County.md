@@ -17,7 +17,8 @@ Once the initial data is loaded, we're ready to scrape.
   * Since we try to be polite, and throttle our requests, this command will take a while to run... at least 3 days. 
 2. **ONLY AFTER** the first command has finished, we can run this second command to scrape mortgage information. it depends on information downloaded in the first command, so otherwise we'd be wasting time.
   * `cd` up to the initial folder of the project (`property_projects_ohio`, where `manage.py` is) and run the command `python manage.py warren-mort`
-  * This command will also likely take a while to run!
+  * This command will also likely take a while to run, and could encounter some unexpected exceptions.
+  * In the event unexpected exceptions occur, you can set the script to run infinitely by using the following command: `python infinite.py warren-mort` In this case, we'll want to keep track of the scraper's progress on our homepage, so that once the script finishes, we won't keep running. 
 
 
 # Filtering Data Queried 
