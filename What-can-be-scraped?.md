@@ -55,6 +55,5 @@ Key: <br>
 ❌ Date of LLC Name change <br>
 ❌ Property Rating <br>
 ❌ Tax Delinquent <br>
-⌛️ Tax Datas <br>
-⌛️ Property Transfers <br>
+⚠️  Property Transfers: Site doesn't explicitly list who guarantor is on site, so we store a blank line -- in keeping with the idea that this system stores what information it can, but leaves blank unknown information.  <br>
 ⌛️ Current Mortgage Info (Scraped from other site) <br>
