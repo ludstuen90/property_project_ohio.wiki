@@ -54,5 +54,11 @@ Key: <br>
 ## Franklin County
 ❌ Date of LLC Name change <br>
 ❌ Property Rating <br>
+❌ Tax Delinquent
+⌛️ Rental Occupancy Boolean
+⌛️ Tax Datas
+⌛️ Property Transfers
+⌛️ Current Mortgage Info (Scraped from other site)
+
 
 *** Coming up next! ***
