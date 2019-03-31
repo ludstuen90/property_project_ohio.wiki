@@ -37,6 +37,7 @@ Key: <br>
 ⌛️  Date of LLC name change (<a href="https://github.com/ludstuen90/property_project_ohio/issues/54">*Enhancement, not MVP*</a>) <br>
 ❌ Property Class <br>
 ❌ Property Rating <br>
+❌ Rental Occupancy Boolean<br>
 ⌛️ Property Transfers (*Enhancement, not MVP*) <br>
 ⌛️ Delinquent Tax Amount (<a href="https://github.com/ludstuen90/property_project_ohio/issues/53">*Enhancement, not MVP*</a>) <br>
 
@@ -47,6 +48,7 @@ Key: <br>
 ❌ CAUV property<br>
 ❌ Next year's taxes (Pay in 2019, as of December, 2018... in 2019, this would be taxes for pay year 2020)<br>
 ❌ Date of LLC name change <br>
+❌ Rental Occupancy Boolean<br>
 ⌛️ School District (<a href="https://github.com/ludstuen90/property_project_ohio/issues/104">*Enhancement, not MVP*</a></a>)<br>
 
 ## Franklin County
