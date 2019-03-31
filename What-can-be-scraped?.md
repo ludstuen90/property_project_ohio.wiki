@@ -50,4 +50,7 @@ Key: <br>
 ⌛️ School District (<a href="https://github.com/ludstuen90/property_project_ohio/issues/104">*Enhancement, not MVP*</a></a>)<br>
 
 ## Franklin County
+❌ Date of LLC Name change <br>
+❌ Property Rating <br>
+
 *** Coming up next! ***
