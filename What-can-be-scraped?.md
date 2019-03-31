@@ -52,8 +52,9 @@ Key: <br>
 ⌛️ School District (<a href="https://github.com/ludstuen90/property_project_ohio/issues/104">*Enhancement, not MVP*</a></a>)<br>
 
 ## Franklin County
+❌ Account Number (Only applicable in Warren County)
 ❌ Date of LLC Name change <br>
 ❌ Property Rating <br>
-❌ Tax Delinquent <br>
+❌ Tax Delinquent/Tax Delinquent Year <br>
 ⚠️  Property Transfers: Site doesn't explicitly list who guarantor is on site, so we store a blank line -- in keeping with the idea that this system stores what information it can, but leaves blank unknown information.  <br>
 ⌛️ Current Mortgage Info (Scraped from other site) <br>
