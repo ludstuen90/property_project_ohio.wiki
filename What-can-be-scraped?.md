@@ -52,7 +52,7 @@ Key: <br>
 ⌛️ School District (<a href="https://github.com/ludstuen90/property_project_ohio/issues/104">*Enhancement, not MVP*</a></a>)<br>
 
 ## Franklin County
-❌ Account Number (Only applicable in Warren County)
+❌ Account Number (Only applicable in Warren County)<br>
 ❌ Date of LLC Name change <br>
 ❌ Property Rating <br>
 ❌ Tax Delinquent/Tax Delinquent Year <br>
