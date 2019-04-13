@@ -11,7 +11,6 @@ At this point, you will be presented with a series of folders:
 
 Download the `Parcel.csv` file inside each folder. Make sure the csv files don't overwrite one another. 
 
-
-
-
-
+It's necessary to load the files one by one. For each file, do the following process: 
+*  Save the `Parcel.csv` file inside the `propertyrecords/parcel_data` folder with the name `franklin.csv`. **The name is Case Sensitive**
+*  To load the file into the system, navigate in the command prompt to where the `manage.py` file is located, and run the command `python manage.py franklin-init`. The records will be loaded into the system.
