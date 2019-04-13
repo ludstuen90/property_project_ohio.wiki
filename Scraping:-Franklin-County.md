@@ -14,3 +14,8 @@ Download the `Parcel.csv` file inside each folder. Make sure the csv files don't
 It's necessary to load the files one by one. For each file, do the following process: 
 *  Save the `Parcel.csv` file inside the `propertyrecords/parcel_data` folder with the name `franklin.csv`. **The name is Case Sensitive**
 *  To load the file into the system, navigate in the command prompt to where the `manage.py` file is located, and run the command `python manage.py franklin-init`. The records will be loaded into the system.
+
+# Running the scraper
+To run the scraper, navigate in the command line into one of the `scrapyohio` folders, and run the following command: `scrapy crawl franklin`
+
+That's it! It's normal to see a `404` error when the scraper looks for a `robots.txt` file, and a few `500` server errors as the scraper starts up. Once the scraper begins processing records, you will be able to see the parcel number of the record that is scraped. 
