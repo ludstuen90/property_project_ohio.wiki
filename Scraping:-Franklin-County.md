@@ -19,3 +19,5 @@ It's necessary to load the files one by one. For each file, do the following pro
 To run the scraper, navigate in the command line into one of the `scrapyohio` folders, and run the following command: `scrapy crawl franklin`
 
 That's it! It's normal to see a `404` error when the scraper looks for a `robots.txt` file, and a few `500` server errors as the scraper starts up. Once the scraper begins processing records, you will be able to see the parcel number of the record that is scraped. 
+
+To stop the scraper, press `ctrl + c` and wait for the scraper to stop... it can take up to 15 seconds to stop. 
