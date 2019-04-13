@@ -7,3 +7,9 @@ Online Tools > Data Library > Parcel_CSV > *Select the most recent year*
 At this point, you will be presented with a series of folders: 
 
 Download the `Parcel.csv` file inside each folder. Make sure the csv files don't overwrite one another. 
+
+<img width="1280" alt="Captura de Pantalla 2019-04-13 a la(s) 16 34 47" src="https://user-images.githubusercontent.com/6817579/56084559-0ef37c00-5e0b-11e9-86ee-57219570df82.png">
+
+
+<img width="607" alt="Captura de Pantalla 2019-04-13 a la(s) 16 37 07" src="https://user-images.githubusercontent.com/6817579/56084563-174bb700-5e0b-11e9-9b61-1f9207fa2b55.png">
+
