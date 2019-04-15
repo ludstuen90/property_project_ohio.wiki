@@ -16,6 +16,7 @@ You can load the files one by one. For each file, do the following process:
 *  To load the file into the system, navigate in the command prompt to where the `manage.py` file is located, and run the command `python manage.py franklin-init`. The records will be loaded into the system.
 
 Or if you would like to download the CSV files from the Franklin County Website and merge them, you can run the following code: 
+
 `install.packages("rio")
 library(rio)
 
