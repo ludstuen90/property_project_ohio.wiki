@@ -11,9 +11,28 @@ At this point, you will be presented with a series of folders:
 
 Download the `Parcel.csv` file inside each folder. Make sure the csv files don't overwrite one another. 
 
-It's necessary to load the files one by one. For each file, do the following process: 
+You can load the files one by one. For each file, do the following process: 
 *  Save the `Parcel.csv` file inside the `propertyrecords/parcel_data` folder with the name `franklin.csv`. **The name is Case Sensitive**
 *  To load the file into the system, navigate in the command prompt to where the `manage.py` file is located, and run the command `python manage.py franklin-init`. The records will be loaded into the system.
+
+Or if you would like to download the CSV files from the Franklin County Website and merge them, you can run the following code: 
+`install.packages("rio")
+library(rio)
+
+install.packages("readr")
+library(readr)
+
+ParcelSet1 <- read_csv("ftp://apps.franklincountyauditor.com/Parcel_CSV/2019/01/Parcel.csv")
+ParcelSet2 <- read_csv("ftp://apps.franklincountyauditor.com/Parcel_CSV/2019/02/Parcel.csv")
+ParcelSet3 <- read_csv("ftp://apps.franklincountyauditor.com/Parcel_CSV/2019/03/Parcel.csv")
+ParcelSet4 <- read_csv("ftp://apps.franklincountyauditor.com/Parcel_CSV/2019/04/Parcel.csv")
+
+FranklinData <- do.call("rbind", list(ParcelSet1, ParcelSet2, ParcelSet3, ParcelSet4))
+rio::export(FranklinData,"franklin.csv")`
+
+* The Franklin County auditor's office has a pretty logical way of naming files, so running this script would download all the 2019 files. You would have to change this for each year you want to download and the number of CSVs it contains. (Which might be different, so I didn't add it as a variable in here.) But be sure to save it in the `propertyrecords/parcel_data` folder with the name `franklin.csv`. **NOTE: The name is Case Sensitive**
+*  To load the file into the system, navigate in the command prompt to where the `manage.py` file is located, and run the command `python manage.py franklin-init`. The records will be loaded into the system.
+
 
 # Running the scraper
 To run the scraper, navigate in the command line into one of the `scrapyohio` folders, and run the following command: `scrapy crawl franklin`
