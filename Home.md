@@ -10,6 +10,10 @@ Instructions for Scraping are a bit different for each county. The specific comm
 
 [Cuyahoga County](https://github.com/ludstuen90/property_project_ohio/wiki/Scraping:-Cuyahoga-County)
 
+
+# Proxy Information
+Our project has the ability to pass requests through proxies. <a href="https://github.com/ludstuen90/property_project_ohio/wiki/Proxy-Information">Click here to read information on how our proxy is set up. 
+
 # Scraped Information
 
 What <a href="https://github.com/ludstuen90/property_project_ohio/wiki/What-can-be-scraped%3F">information are we scraping</a>? Click here to see a list of all information that is scraped, and a status update on each county. 
