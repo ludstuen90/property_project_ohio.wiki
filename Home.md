@@ -36,7 +36,7 @@ With any additional questions, the following documentation links are very helpfu
 
 [https://doc.scrapy.org/](https://doc.scrapy.org/)
 
-# Making Copy of the Database
+# Making A Copy of the Database
 
 Run this command in the command line `pg_dump dbname > dbname.bak`
 where dbname is the name of the database, and dbname.bak will be the name of the file output in the current terminal location.
