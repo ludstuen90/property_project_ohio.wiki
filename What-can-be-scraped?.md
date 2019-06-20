@@ -61,3 +61,6 @@ Key: <br>
 
 ## Summit County
 ⌛️Beginning the process of scraping records
+
+## Hamilton County
+⌛️Beginning the process of scraping records
