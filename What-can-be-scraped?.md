@@ -63,4 +63,4 @@ Key: <br>
 ⌛️Beginning the process of scraping records
 
 ## Hamilton County
-⌛️Beginning the process of scraping records
+❌Recorder data unstructured; will not analyze Hamilton County
