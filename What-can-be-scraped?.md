@@ -64,3 +64,4 @@ Key: <br>
 
 ## Hamilton County
 ❌Recorder data unstructured; will not analyze Hamilton County
+Files to scrape hamilton county captured in commit https://github.com/ludstuen90/property_project_ohio/pull/153/commits/5452c59fa5ffd4c446019a2e6fe8c1dfde0a8c7d
