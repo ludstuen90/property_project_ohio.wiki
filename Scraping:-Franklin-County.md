@@ -42,3 +42,6 @@ To run the scraper, navigate in the command line into one of the `scrapyohio` fo
 That's it! It's normal to see a `404` error when the scraper looks for a `robots.txt` file, and a few `500` server errors as the scraper starts up. Once the scraper begins processing records, you will be able to see the parcel number of the record that is scraped. 
 
 To stop the scraper, press `ctrl + c` and wait for the scraper to stop... it can take up to 15 seconds to stop. 
+
+# Run the Franklin County Real Estate Scraper
+In the same folder as indicated above, run the command `scrapy crawl franklin-real`
