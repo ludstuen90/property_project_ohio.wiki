@@ -43,5 +43,5 @@ That's it! It's normal to see a `404` error when the scraper looks for a `robots
 
 To stop the scraper, press `ctrl + c` and wait for the scraper to stop... it can take up to 15 seconds to stop. 
 
-# Run the Franklin County Real Estate Scraper
-In the same folder as indicated above, run the command `scrapy crawl franklin-real`
+# Run the Franklin County Real Estate Scraper (Recorder's Data)
+In the same folder as indicated above, run the command `scrapy crawl franklin-real`. This also needs to be run from the scrapyohio folder. 
