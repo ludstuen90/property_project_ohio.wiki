@@ -18,9 +18,9 @@ must be run in a specific order for the scraper to work correctly.
 
 Run the commands in the following order, from the same folder as the `manage.py` location
 
-`python manage.py montgomery-taxroll`
-`python manage.py montgomery-delinquent`
-`python manage.py montgomery-xfers`
+`python manage.py montgomery-taxroll` <br>
+`python manage.py montgomery-delinquent` <br>
+`python manage.py montgomery-xfers` <br>
 
 
 
