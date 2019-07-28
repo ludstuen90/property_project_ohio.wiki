@@ -61,6 +61,14 @@ Key: <br>
 ## Summit County
 ⌛️Beginning the process of scraping records
 
+## Montgomery County
+❌ date sold <br>
+⌛️ mortgate date, amount  <br>
+❌ property_rating <br>
+❌ school_district (Though the school district name is stored correctly, this refers to the number) <br>
+❌ owner_occupancy <br>
+❌ tax lien <br>
+
 ## Hamilton County
 ❌Recorder data unstructured; will not analyze Hamilton County
 Files to scrape hamilton county captured in commit `5452c59fa5ffd4c446019a2e6fe8c1dfde0a8c7d`
