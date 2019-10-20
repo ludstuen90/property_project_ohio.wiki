@@ -62,12 +62,28 @@ Key: <br>
 ⌛️Beginning the process of scraping records
 
 ## Montgomery County
+<b>Via CSV files</b>: <br>
 ❌ date sold <br>
 ⌛️ mortgate date, amount  <br>
 ❌ property_rating <br>
 ❌ school_district (Though the school district name is stored correctly, this refers to the number) <br>
 ❌ owner_occupancy <br>
 ❌ tax lien <br>
+
+<b>Via mcrealestate.org site</b>: <br>
+❌ date_of_LLC_name_change <br>
+❌ date_of_mortgage <br>
+❌ mortgage_amount  (Another site) <br>
+:question: property_class <br>
+:question: property_rating <br>
+:warning: land_use Available in a non-integer format: `R - SINGLE FAMILY DWELLING, PLATTED LOT` - not capturing <br>
+❌ school_district_name <br>
+❌ school_district <br>
+❌ tax_lien <br>
+❌ tax_lien_information_source <br>
+:warning: cauv_property - County is still updating this info, as of Oct. 2019<br>
+:question:   owner_occupancy_indicated -- potentiall, but not sure<br>
+
 
 ## Hamilton County
 ❌Recorder data unstructured; will not analyze Hamilton County
